@@ -1,0 +1,4 @@
+build/
+raw_assets/
+*.apk
+*.jks
